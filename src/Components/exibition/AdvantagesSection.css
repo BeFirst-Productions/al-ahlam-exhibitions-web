@@ -1,0 +1,136 @@
+/* WRAPPER */
+.adv-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f4e8ff, #ffe3e7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 80px 50px;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.adv-left {
+  flex: 1;
+  min-width: 320px;
+  max-width: 550px;
+}
+
+.adv-heading {
+  font-size: 48px;
+  font-weight: 500;
+  color: #b38b28;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+/* MAIN CARD */
+.adv-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* SECTIONS */
+.section {
+  margin-bottom: 35px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  background: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* LIST ITEMS */
+.section ul {
+  padding-left: 20px;
+}
+
+.section ul li {
+  margin: 8px 0;
+  font-size: 17px;
+  color: #333;
+  list-style: none;
+  position: relative;
+}
+
+.section ul li::before {
+  content: "✔";
+  position: absolute;
+  left: -20px;
+  top: 0;
+  color: #0a3d62;
+  font-weight: bold;
+}
+
+/* RIGHT IMAGE — INCREASED HEIGHT */
+.adv-right img {
+  width: 550px;
+  height: 620px;      /* Increased height */
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* ============= RESPONSIVE BREAKPOINTS ============= */
+
+/* Laptop / Tablet */
+@media (max-width: 1100px) {
+  .adv-wrapper {
+    gap: 30px;
+    padding: 60px 30px;
+  }
+
+  .adv-right img {
+    width: 480px;
+    height: 560px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  .adv-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .adv-left {
+    max-width: 100%;
+  }
+
+  .adv-heading {
+    text-align: center;
+  }
+
+  .adv-right img {
+    width: 90%;
+    height: auto;
+    max-height: 550px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .adv-card {
+    padding: 25px;
+  }
+
+  .adv-heading {
+    font-size: 36px;
+  }
+
+  .adv-right img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+  }
+}

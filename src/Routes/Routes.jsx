@@ -15,6 +15,7 @@ import ContactPage from "../Pages/ContactPage";
 import BlogGridPage from "../Pages/BlogGridPage";
 import BlogSidebarPage from "../Pages/BlogSidebarPage";
 import BlogDeatilsPage from "../Pages/BlogDeatilsPage";
+import ExibitionPage from "../Pages/ExibtionPage";
 
 export const router = createBrowserRouter([
     {
@@ -28,6 +29,10 @@ export const router = createBrowserRouter([
         {
             path: "/about",
             element:<AboutPage></AboutPage>,
+        }, 
+        {
+            path: "/exibition",
+            element:<ExibitionPage/>
         }, 
         {
           path: "/service",
